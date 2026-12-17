@@ -1,0 +1,225 @@
+﻿year,resource,production_mtoe,total_production_mtoe,share_pct,geography,source_excel_row,primary_electricity_mtoe_reference
+1970,Coal,92.792,110.807,83.74200186,United Kingdom including UKCS production,7,7.388
+1970,Petroleum,0.166,110.807,0.1498100301,United Kingdom including UKCS production,7,7.388
+1970,Natural gas,10.461,110.807,9.440739303,United Kingdom including UKCS production,7,7.388
+1970,Other primary energy,7.388,110.807,6.667448807,United Kingdom including UKCS production,7,7.388
+1971,Coal,94.178,119.45,78.84303056,United Kingdom including UKCS production,8,7.661
+1971,Petroleum,0.227,119.45,0.1900376727,United Kingdom including UKCS production,8,7.661
+1971,Natural gas,17.384,119.45,14.55336961,United Kingdom including UKCS production,8,7.661
+1971,Other primary energy,7.661,119.45,6.41356216,United Kingdom including UKCS production,8,7.661
+1972,Coal,76.484,110.089,69.47469774,United Kingdom including UKCS production,9,8.163
+1972,Petroleum,0.358,110.089,0.325191436,United Kingdom including UKCS production,9,8.163
+1972,Natural gas,25.084,110.089,22.78520106,United Kingdom including UKCS production,9,8.163
+1972,Other primary energy,8.163,110.089,7.414909755,United Kingdom including UKCS production,9,8.163
+1973,Coal,82.636,118.064,69.99254642,United Kingdom including UKCS production,10,7.793
+1973,Petroleum,0.4,118.064,0.3387992953,United Kingdom including UKCS production,10,7.793
+1973,Natural gas,27.235,118.064,23.06799702,United Kingdom including UKCS production,10,7.793
+1973,Other primary energy,7.793,118.064,6.600657271,United Kingdom including UKCS production,10,7.793
+1974,Coal,68.63,111.237,61.69709719,United Kingdom including UKCS production,11,9.322
+1974,Petroleum,0.438,111.237,0.3937538769,United Kingdom including UKCS production,11,9.322
+1974,Natural gas,32.847,111.237,29.52884382,United Kingdom including UKCS production,11,9.322
+1974,Other primary energy,9.322,111.237,8.380305114,United Kingdom including UKCS production,11,9.322
+1975,Coal,79.172,123.496,64.10895899,United Kingdom including UKCS production,12,8.446
+1975,Petroleum,1.675,123.496,1.356319233,United Kingdom including UKCS production,12,8.446
+1975,Natural gas,34.203,123.496,27.69563387,United Kingdom including UKCS production,12,8.446
+1975,Other primary energy,8.446,123.496,6.839087906,United Kingdom including UKCS production,12,8.446
+1976,Coal,75.988,135.274,56.17339622,United Kingdom including UKCS production,13,9.951
+1976,Petroleum,13.114,135.274,9.694398037,United Kingdom including UKCS production,13,9.951
+1976,Natural gas,36.221,135.274,26.77602496,United Kingdom including UKCS production,13,9.951
+1976,Other primary energy,9.951,135.274,7.356180789,United Kingdom including UKCS production,13,9.951
+1977,Coal,74.769,164.773,45.37697317,United Kingdom including UKCS production,14,10.973
+1977,Petroleum,41.186,164.773,24.99560001,United Kingdom including UKCS production,14,10.973
+1977,Natural gas,37.845,164.773,22.96796198,United Kingdom including UKCS production,14,10.973
+1977,Other primary energy,10.973,164.773,6.65946484,United Kingdom including UKCS production,14,10.973
+1978,Coal,75.479,180.212,41.88344838,United Kingdom including UKCS production,15,10.308
+1978,Petroleum,58.184,180.212,32.28641822,United Kingdom including UKCS production,15,10.308
+1978,Natural gas,36.241,180.212,20.11020354,United Kingdom including UKCS production,15,10.308
+1978,Other primary energy,10.308,180.212,5.71992986,United Kingdom including UKCS production,15,10.308
+1979,Coal,74.028,205.188,36.07813322,United Kingdom including UKCS production,16,10.598
+1979,Petroleum,83.966,205.188,40.92149638,United Kingdom including UKCS production,16,10.598
+1979,Natural gas,36.596,205.188,17.835351,United Kingdom including UKCS production,16,10.598
+1979,Other primary energy,10.598,205.188,5.165019397,United Kingdom including UKCS production,16,10.598
+1980,Coal,78.502,210.45,37.30197196,United Kingdom including UKCS production,17,10.247
+1980,Petroleum,86.911,210.45,41.29769541,United Kingdom including UKCS production,17,10.247
+1980,Natural gas,34.79,210.45,16.53124258,United Kingdom including UKCS production,17,10.247
+1980,Other primary energy,10.247,210.45,4.869090045,United Kingdom including UKCS production,17,10.247
+1981,Coal,78.008,220.223,35.42227651,United Kingdom including UKCS production,18,10.562
+1981,Petroleum,96.941,220.223,44.01947117,United Kingdom including UKCS production,18,10.562
+1981,Natural gas,34.712,220.223,15.76220467,United Kingdom including UKCS production,18,10.562
+1981,Other primary energy,10.562,220.223,4.796047643,United Kingdom including UKCS production,18,10.562
+1982,Coal,76.069,236.143,32.21310816,United Kingdom including UKCS production,19,12.274
+1982,Petroleum,112.519,236.143,47.64867051,United Kingdom including UKCS production,19,12.274
+1982,Natural gas,35.281,236.143,14.94052333,United Kingdom including UKCS production,19,12.274
+1982,Other primary energy,12.274,236.143,5.197698005,United Kingdom including UKCS production,19,12.274
+1983,Coal,72.696,248.423,29.26299095,United Kingdom including UKCS production,20,13.866
+1983,Petroleum,125.482,248.423,50.51142608,United Kingdom including UKCS production,20,13.866
+1983,Natural gas,36.379,248.423,14.64397419,United Kingdom including UKCS production,20,13.866
+1983,Other primary energy,13.866,248.423,5.581608788,United Kingdom including UKCS production,20,13.866
+1984,Coal,30.719,218.773,14.04149507,United Kingdom including UKCS production,21,14.845
+1984,Petroleum,137.646,218.773,62.91727041,United Kingdom including UKCS production,21,14.845
+1984,Natural gas,35.563,218.773,16.25566226,United Kingdom including UKCS production,21,14.845
+1984,Other primary energy,14.845,218.773,6.78557226,United Kingdom including UKCS production,21,14.845
+1985,Coal,56.572,252.506,22.4042201,United Kingdom including UKCS production,22,16.851
+1985,Petroleum,139.404,252.506,55.20819307,United Kingdom including UKCS production,22,16.851
+1985,Natural gas,39.679,252.506,15.71408204,United Kingdom including UKCS production,22,16.851
+1985,Other primary energy,16.851,252.506,6.673504788,United Kingdom including UKCS production,22,16.851
+1986,Coal,65.592,262.232,25.01296562,United Kingdom including UKCS production,23,15.839
+1986,Petroleum,139.084,262.232,53.03853077,United Kingdom including UKCS production,23,15.839
+1986,Natural gas,41.717,262.232,15.90843223,United Kingdom including UKCS production,23,15.839
+1986,Other primary energy,15.839,262.232,6.040071387,United Kingdom including UKCS production,23,15.839
+1987,Coal,63.189,256.731,24.6129217,United Kingdom including UKCS production,24,14.797
+1987,Petroleum,135.071,256.731,52.6118778,United Kingdom including UKCS production,24,14.797
+1987,Natural gas,43.674,256.731,17.01158021,United Kingdom including UKCS production,24,14.797
+1987,Other primary energy,14.797,256.731,5.763620287,United Kingdom including UKCS production,24,14.797
+1988,Coal,63.303,248.469,25.47722251,United Kingdom including UKCS production,25,16.99
+1988,Petroleum,125.469,248.469,50.49684266,United Kingdom including UKCS production,25,16.99
+1988,Natural gas,42.059,248.469,16.92726256,United Kingdom including UKCS production,25,16.99
+1988,Other primary energy,17.638,248.469,7.098672269,United Kingdom including UKCS production,25,16.99
+1989,Coal,60.882,221.32,27.50858485,United Kingdom including UKCS production,26,18.15
+1989,Petroleum,100.373,221.32,45.35197903,United Kingdom including UKCS production,26,18.15
+1989,Natural gas,41.188,221.32,18.61015724,United Kingdom including UKCS production,26,18.15
+1989,Other primary energy,18.877,221.32,8.529278872,United Kingdom including UKCS production,26,18.15
+1990,Coal,56.443,219.446,25.72067844,United Kingdom including UKCS production,27,16.706
+1990,Petroleum,100.104,219.446,45.6166893,United Kingdom including UKCS production,27,16.706
+1990,Natural gas,45.48,219.446,20.72491638,United Kingdom including UKCS production,27,16.706
+1990,Other primary energy,17.419,219.446,7.937715885,United Kingdom including UKCS production,27,16.706
+1991,Coal,57.555,226.669,25.39165038,United Kingdom including UKCS production,28,17.83
+1991,Petroleum,99.89,226.669,44.068664,United Kingdom including UKCS production,28,17.83
+1991,Natural gas,50.638,226.669,22.34006415,United Kingdom including UKCS production,28,17.83
+1991,Other primary energy,18.586,226.669,8.199621474,United Kingdom including UKCS production,28,17.83
+1992,Coal,51.514,226.547,22.73876944,United Kingdom including UKCS production,29,18.924
+1992,Petroleum,103.734,226.547,45.78917399,United Kingdom including UKCS production,29,18.924
+1992,Natural gas,51.494,226.547,22.72994125,United Kingdom including UKCS production,29,18.924
+1992,Other primary energy,19.805,226.547,8.742115323,United Kingdom including UKCS production,29,18.924
+1993,Coal,41.588,234.882,17.7059119,United Kingdom including UKCS production,30,21.969
+1993,Petroleum,109.613,234.882,46.66726271,United Kingdom including UKCS production,30,21.969
+1993,Natural gas,60.542,234.882,25.77549578,United Kingdom including UKCS production,30,21.969
+1993,Other primary energy,23.139,234.882,9.851329604,United Kingdom including UKCS production,30,21.969
+1994,Coal,29.704,256.559,11.57784369,United Kingdom including UKCS production,31,21.67
+1994,Petroleum,138.937,256.559,54.15401526,United Kingdom including UKCS production,31,21.67
+1994,Natural gas,64.636,256.559,25.19342529,United Kingdom including UKCS production,31,21.67
+1994,Other primary energy,23.282,256.559,9.074715757,United Kingdom including UKCS production,31,21.67
+1995,Coal,32.751,269.738,12.14178203,United Kingdom including UKCS production,32,21.735
+1995,Petroleum,142.746,269.738,52.92024112,United Kingdom including UKCS production,32,21.735
+1995,Natural gas,70.807,269.738,26.25028732,United Kingdom including UKCS production,32,21.735
+1995,Other primary energy,23.434,269.738,8.687689536,United Kingdom including UKCS production,32,21.735
+1996,Coal,31.1354,281.55932,11.05820258,United Kingdom including UKCS production,33,22.39263
+1996,Petroleum,142.07894,281.55932,50.46145871,United Kingdom including UKCS production,33,22.39263
+1996,Natural gas,84.18048,281.55932,29.89795543,United Kingdom including UKCS production,33,22.39263
+1996,Other primary energy,24.1645,281.55932,8.582383279,United Kingdom including UKCS production,33,22.39263
+1997,Coal,30.30342,282.08192,10.74277288,United Kingdom including UKCS production,34,23.53525
+1997,Petroleum,140.44262,282.08192,49.78788431,United Kingdom including UKCS production,34,23.53525
+1997,Natural gas,85.88745,282.08192,30.44769761,United Kingdom including UKCS production,34,23.53525
+1997,Other primary energy,25.44843,282.08192,9.021645202,United Kingdom including UKCS production,34,23.53525
+1998,Coal,25.75714,287.23439,8.967289745,United Kingdom including UKCS production,35,23.95184
+1998,Petroleum,145.26273,287.23439,50.57288927,United Kingdom including UKCS production,35,23.95184
+1998,Natural gas,90.18564,287.23439,31.39792558,United Kingdom including UKCS production,35,23.95184
+1998,Other primary energy,26.02888,287.23439,9.061895409,United Kingdom including UKCS production,35,23.95184
+1999,Coal,23.21926,297.65673,7.800683694,United Kingdom including UKCS production,36,22.94298
+1999,Petroleum,150.16043,297.65673,50.44751718,United Kingdom including UKCS production,36,22.94298
+1999,Natural gas,99.10877,297.65673,33.29633098,United Kingdom including UKCS production,36,22.94298
+1999,Other primary energy,25.16827,297.65673,8.45546815,United Kingdom including UKCS production,36,22.94298
+2000,Coal,19.55148,288.69075,6.772464999,United Kingdom including UKCS production,37,20.15394
+2000,Petroleum,138.28208,288.69075,47.89972661,United Kingdom including UKCS production,37,20.15394
+2000,Natural gas,108.3969,288.69075,37.54775655,United Kingdom including UKCS production,37,20.15394
+2000,Other primary energy,22.46029,288.69075,7.780051837,United Kingdom including UKCS production,37,20.15394
+2001,Coal,19.96876,277.42754,7.197829026,United Kingdom including UKCS production,38,21.22801
+2001,Petroleum,127.82829,277.42754,46.07627995,United Kingdom including UKCS production,38,21.22801
+2001,Natural gas,105.86956,277.42754,38.16115732,United Kingdom including UKCS production,38,21.22801
+2001,Other primary energy,23.76093,277.42754,8.564733696,United Kingdom including UKCS production,38,21.22801
+2002,Coal,18.80758,272.86563,6.892615974,United Kingdom including UKCS production,39,20.62003
+2002,Petroleum,127.03689,272.86563,46.55657438,United Kingdom including UKCS production,39,20.62003
+2002,Natural gas,103.64617,272.86563,37.98432584,United Kingdom including UKCS production,39,20.62003
+2002,Other primary energy,23.37499,272.86563,8.566483804,United Kingdom including UKCS production,39,20.62003
+2003,Coal,17.63583,260.31143,6.774896515,United Kingdom including UKCS production,40,20.42953
+2003,Petroleum,116.24208,260.31143,44.6550042,United Kingdom including UKCS production,40,20.42953
+2003,Natural gas,102.99622,260.31143,39.56653767,United Kingdom including UKCS production,40,20.42953
+2003,Other primary energy,23.4373,260.31143,9.003561618,United Kingdom including UKCS production,40,20.42953
+2004,Coal,15.59369,238.37912,6.541550283,United Kingdom including UKCS production,41,18.74729
+2004,Petroleum,104.54729,238.37912,43.85757024,United Kingdom including UKCS production,41,18.74729
+2004,Natural gas,96.41076,238.37912,40.4442973,United Kingdom including UKCS production,41,18.74729
+2004,Other primary energy,21.82738,238.37912,9.15658217,United Kingdom including UKCS production,41,18.74729
+2005,Coal,12.71383,216.54214,5.871295998,United Kingdom including UKCS production,42,19.04512
+2005,Petroleum,92.88278,216.54214,42.893628,United Kingdom including UKCS production,42,19.04512
+2005,Natural gas,88.21919,216.54214,40.73996406,United Kingdom including UKCS production,42,19.04512
+2005,Other primary energy,22.72634,216.54214,10.49511194,United Kingdom including UKCS production,42,19.04512
+2006,Coal,11.41793,197.24734,5.78863573,United Kingdom including UKCS production,43,17.89026
+2006,Petroleum,83.95795,197.24734,42.56480721,United Kingdom including UKCS production,43,17.89026
+2006,Natural gas,80.01187,197.24734,40.5642327,United Kingdom including UKCS production,43,17.89026
+2006,Other primary energy,21.85959,197.24734,11.08232435,United Kingdom including UKCS production,43,17.89026
+2007,Coal,10.69658,185.97044,5.75176356,United Kingdom including UKCS production,44,14.92795
+2007,Petroleum,83.91154,185.97044,45.12090201,United Kingdom including UKCS production,44,14.92795
+2007,Natural gas,72.12462,185.97044,38.78284097,United Kingdom including UKCS production,44,14.92795
+2007,Other primary energy,19.2377,185.97044,10.34449346,United Kingdom including UKCS production,44,14.92795
+2008,Coal,11.3052,177.63081,6.36443644,United Kingdom including UKCS production,45,12.96545
+2008,Petroleum,78.71484,177.63081,44.31373138,United Kingdom including UKCS production,45,12.96545
+2008,Natural gas,69.5238,177.63081,39.13949387,United Kingdom including UKCS production,45,12.96545
+2008,Other primary energy,18.08697,177.63081,10.1823383,United Kingdom including UKCS production,45,12.96545
+2009,Coal,11.03867,166.17226,6.642907787,United Kingdom including UKCS production,46,16.47925
+2009,Petroleum,74.73855,166.17226,44.97655024,United Kingdom including UKCS production,46,16.47925
+2009,Natural gas,58.47497,166.17226,35.18936915,United Kingdom including UKCS production,46,16.47925
+2009,Other primary energy,21.92007,166.17226,13.19117282,United Kingdom including UKCS production,46,16.47925
+2010,Coal,11.42517,156.66354,7.292807248,United Kingdom including UKCS production,47,15.12283
+2010,Petroleum,68.98282,156.66354,44.03246601,United Kingdom including UKCS production,47,15.12283
+2010,Natural gas,55.3176,156.66354,35.30981108,United Kingdom including UKCS production,47,15.12283
+2010,Other primary energy,20.93795,156.66354,13.36491567,United Kingdom including UKCS production,47,15.12283
+2011,Coal,11.53201,136.11543,8.472228314,United Kingdom including UKCS production,48,17.50912
+2011,Petroleum,56.90214,136.11543,41.8043274,United Kingdom including UKCS production,48,17.50912
+2011,Natural gas,44.02649,136.11543,32.34496633,United Kingdom including UKCS production,48,17.50912
+2011,Other primary energy,23.65479,136.11543,17.37847796,United Kingdom including UKCS production,48,17.50912
+2012,Coal,10.58284,120.94997,8.749766536,United Kingdom including UKCS production,49,17.48592
+2012,Petroleum,48.75582,120.94997,40.31073344,United Kingdom including UKCS production,49,17.48592
+2012,Natural gas,37.44376,120.94997,30.95805646,United Kingdom including UKCS production,49,17.48592
+2012,Other primary energy,24.16755,120.94997,19.98144357,United Kingdom including UKCS production,49,17.48592
+2013,Coal,7.9733,113.38328,7.032165589,United Kingdom including UKCS production,50,18.46215
+2013,Petroleum,44.46848,113.38328,39.2196098,United Kingdom including UKCS production,50,18.46215
+2013,Natural gas,35.33045,113.38328,31.16019399,United Kingdom including UKCS production,50,18.46215
+2013,Other primary energy,25.61105,113.38328,22.58803062,United Kingdom including UKCS production,50,18.46215
+2014,Coal,7.28909,112.07874,6.503543848,United Kingdom including UKCS production,51,17.45339
+2014,Petroleum,43.70546,112.07874,38.99531704,United Kingdom including UKCS production,51,17.45339
+2014,Natural gas,35.76145,112.07874,31.90743401,United Kingdom including UKCS production,51,17.45339
+2014,Other primary energy,25.32274,112.07874,22.5937051,United Kingdom including UKCS production,51,17.45339
+2015,Coal,5.38409,122.99785,4.377385458,United Kingdom including UKCS production,52,20.13168
+2015,Petroleum,49.54363,122.99785,40.28007807,United Kingdom including UKCS production,52,20.13168
+2015,Natural gas,38.84703,122.99785,31.58350329,United Kingdom including UKCS production,52,20.13168
+2015,Other primary energy,29.2231,122.99785,23.75903319,United Kingdom including UKCS production,52,20.13168
+2016,Coal,2.87023,124.69748,2.301754614,United Kingdom including UKCS production,53,19.96455
+2016,Petroleum,51.95169,124.69748,41.66218114,United Kingdom including UKCS production,53,19.96455
+2016,Natural gas,39.87599,124.69748,31.97818432,United Kingdom including UKCS production,53,19.96455
+2016,Other primary energy,29.99957,124.69748,24.05787992,United Kingdom including UKCS production,53,19.96455
+2017,Coal,2.06898,125.17095,1.652923462,United Kingdom including UKCS production,54,20.88343
+2017,Petroleum,51.08973,125.17095,40.81596409,United Kingdom including UKCS production,54,20.88343
+2017,Natural gas,40.01591,125.17095,31.96900719,United Kingdom including UKCS production,54,20.88343
+2017,Other primary energy,31.99633,125.17095,25.56210526,United Kingdom including UKCS production,54,20.88343
+2018,Coal,1.90087,129.11782,1.472198028,United Kingdom including UKCS production,55,20.51202
+2018,Petroleum,56.04964,129.11782,43.40968582,United Kingdom including UKCS production,55,20.51202
+2018,Natural gas,38.74338,129.11782,30.00622222,United Kingdom including UKCS production,55,20.51202
+2018,Other primary energy,32.42393,129.11782,25.11189393,United Kingdom including UKCS production,55,20.51202
+2019,Coal,1.78466,127.5985,1.398652805,United Kingdom including UKCS production,56,19.15489
+2019,Petroleum,57.50052,127.5985,45.06363319,United Kingdom including UKCS production,56,19.15489
+2019,Natural gas,37.53793,127.5985,29.41878627,United Kingdom including UKCS production,56,19.15489
+2019,Other primary energy,30.77539,127.5985,24.11892773,United Kingdom including UKCS production,56,19.15489
+2020,Coal,1.15781,123.51138,0.9374115972,United Kingdom including UKCS production,57,18.88534
+2020,Petroleum,53.64761,123.51138,43.43535794,United Kingdom including UKCS production,57,18.88534
+2020,Natural gas,37.80618,123.51138,30.60947097,United Kingdom including UKCS production,57,18.88534
+2020,Other primary energy,30.89978,123.51138,25.0177595,United Kingdom including UKCS production,57,18.88534
+2021,Coal,0.73617,106.85206,0.6889619161,United Kingdom including UKCS production,58,17.03755
+2021,Petroleum,44.73977,106.85206,41.87076038,United Kingdom including UKCS production,58,17.03755
+2021,Natural gas,31.32298,106.85206,29.31434359,United Kingdom including UKCS production,58,17.03755
+2021,Other primary energy,30.05314,106.85206,28.12593412,United Kingdom including UKCS production,58,17.03755
+2022,Coal,0.45198,110.65818,0.4084469851,United Kingdom including UKCS production,59,18.82418
+2022,Petroleum,41.79425,110.65818,37.76878492,United Kingdom including UKCS production,59,18.82418
+2022,Natural gas,36.4175,110.65818,32.90990327,United Kingdom including UKCS production,59,18.82418
+2022,Other primary energy,31.99445,110.65818,28.91286482,United Kingdom including UKCS production,59,18.82418
+2023,Coal,0.35789,101.33256,0.3531836164,United Kingdom including UKCS production,60,17.67098
+2023,Petroleum,36.52576,101.33256,36.04543298,United Kingdom including UKCS production,60,17.67098
+2023,Natural gas,32.95087,101.33256,32.51755408,United Kingdom including UKCS production,60,17.67098
+2023,Other primary energy,31.49804,101.33256,31.08382932,United Kingdom including UKCS production,60,17.67098
+2024,Coal,0.07681,95.11536,0.08075457003,United Kingdom including UKCS production,61,17.78993
+2024,Petroleum,33.29799,95.11536,35.00800502,United Kingdom including UKCS production,61,17.78993
+2024,Natural gas,29.56645,95.11536,31.08483214,United Kingdom including UKCS production,61,17.78993
+2024,Other primary energy,32.17411,95.11536,33.82640827,United Kingdom including UKCS production,61,17.78993
+2025,Coal,0.08626,94.52211,0.09125907155,United Kingdom including UKCS production,62,17.49268
+2025,Petroleum,34.1491,94.52211,36.12816091,United Kingdom including UKCS production,62,17.49268
+2025,Natural gas,28.56531,94.52211,30.22077057,United Kingdom including UKCS production,62,17.49268
+2025,Other primary energy,31.72144,94.52211,33.55980945,United Kingdom including UKCS production,62,17.49268

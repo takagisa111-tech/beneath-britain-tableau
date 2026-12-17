@@ -1,0 +1,9 @@
+year,resource,production_mtoe,total_production_mtoe,share_pct,geography,source_excel_row,primary_electricity_mtoe_reference,resource_order,year_label
+1970,Coal,92.792,110.807,83.74200186,United Kingdom including UKCS production,7,7.388,1,1970
+2025,Coal,0.08626,94.52211,0.09125907155,United Kingdom including UKCS production,62,17.49268,1,2025
+1970,Petroleum,0.166,110.807,0.1498100301,United Kingdom including UKCS production,7,7.388,2,1970
+2025,Petroleum,34.1491,94.52211,36.12816091,United Kingdom including UKCS production,62,17.49268,2,2025
+1970,Natural gas,10.461,110.807,9.440739303,United Kingdom including UKCS production,7,7.388,3,1970
+2025,Natural gas,28.56531,94.52211,30.22077057,United Kingdom including UKCS production,62,17.49268,3,2025
+1970,Other primary energy,7.388,110.807,6.667448807,United Kingdom including UKCS production,7,7.388,4,1970
+2025,Other primary energy,31.72144,94.52211,33.55980945,United Kingdom including UKCS production,62,17.49268,4,2025
