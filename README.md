@@ -4,7 +4,7 @@ An interactive Tableau dashboard on how coal, metals, oil and gas built Britain'
 
 **[View it live on Tableau Public →](https://public.tableau.com/app/profile/yixuan.huang3119/viz/Britain_in_Transition_test3/03IndustrialResources)**
 
-![Beneath Britain dashboard](https://public.tableau.com/views/Britain_in_Transition_test3/03IndustrialResources.png?:showVizHome=no)
+![Beneath Britain dashboard](images/dashboard.webp)
 
 This is my chapter (03 · Industrial Resources) of *Britain in Transition*, a five-chapter group data story built for the MSc Business Analytics programme at Nanyang Technological University. This repository contains only my own chapter.
 
@@ -51,6 +51,7 @@ data/                     the prepared datasets behind the charts
   NSTA_oil_field_2025.csv
   NSTA_monthly_2025.csv
   atlas_geometry.csv      combined chart geometry used by the workbook
+images/dashboard.webp     dashboard screenshot
 images/header_banner.png  dashboard header image
 ```
 
